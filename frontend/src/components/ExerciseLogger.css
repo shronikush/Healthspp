@@ -1,0 +1,83 @@
+.exercise-totals {
+  background: linear-gradient(135deg, #34c759, #28a745);
+  color: white;
+}
+
+.ex-total-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.ex-total-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ex-total-num {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.ex-total-lbl {
+  font-size: 11px;
+  opacity: 0.85;
+}
+
+.ex-divider {
+  width: 1px;
+  height: 40px;
+  background: rgba(255,255,255,0.3);
+}
+
+.exercise-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.exercise-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.exercise-icon {
+  font-size: 28px;
+  width: 36px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.exercise-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.exercise-name {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.exercise-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ex-meta-text {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.exercise-notes {
+  font-size: 13px;
+  color: var(--muted);
+  font-style: italic;
+  margin-top: 2px;
+}

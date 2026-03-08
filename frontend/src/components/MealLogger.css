@@ -1,0 +1,94 @@
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.page-header .section-title {
+  margin-bottom: 0;
+}
+
+.form-row-4 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 8px;
+}
+
+.totals-card {
+  background: var(--primary);
+  color: white;
+}
+
+.totals-row {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+}
+
+.total-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.total-num {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.total-lbl {
+  font-size: 11px;
+  opacity: 0.85;
+}
+
+.meal-type-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.meal-item {
+  border-bottom: 1px solid var(--border);
+  padding: 10px 0;
+}
+
+.meal-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.meal-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.meal-name {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.meal-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.meal-cal {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.meal-macros {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--muted);
+  flex-wrap: wrap;
+}

@@ -1,0 +1,124 @@
+.calorie-bar-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.calorie-bar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.calorie-label {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.calorie-numbers {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.calorie-goal {
+  font-size: 14px;
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.calorie-track {
+  height: 12px;
+  background: #e5e5ea;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.calorie-fill {
+  height: 100%;
+  border-radius: 6px;
+  transition: width 0.5s ease;
+}
+
+.calorie-breakdown {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.card-subtitle {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: var(--text);
+}
+
+.macro-rings {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.progress-ring-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.ring-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.ring-value {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.ring-unit {
+  font-size: 10px;
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.macro-pie {
+  margin-top: 8px;
+}
+
+.summary-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}
+
+.summary-item:last-child {
+  border-bottom: none;
+}
+
+.summary-name {
+  color: var(--text);
+}
+
+.summary-value {
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.muted {
+  color: var(--muted);
+  font-weight: 400;
+}

@@ -1,0 +1,40 @@
+.goals-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.goal-field {
+  display: grid;
+  grid-template-columns: 1fr 120px;
+  align-items: center;
+  gap: 12px;
+}
+
+.goal-field-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+}
+
+.goal-input {
+  text-align: right;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.info-card {
+  background: #f8f9ff;
+  border: 1px solid #dce5ff;
+}
+
+.tips-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 14px;
+  color: #444;
+  line-height: 1.4;
+}
